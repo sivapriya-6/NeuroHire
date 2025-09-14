@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NeuroHire – AI Job Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    
+
+    <h1>🌐NeuroHire</h1>
+      <p class="tagline">AI-powered career guidance for engineers</p>
+    </div>
+    <nav>
+      <a href="signin.html">Sign In</a>
+      <a href="apply.html">Apply Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Welcome to NeuroHire</h2>
+      <p>Find jobs based on your department, skills, and resume insights!</p>
+    </section>
+
+    <!-- 🔍 Keyword Search -->
+    <section class="search-section">
+      <h3>Search for Jobs</h3>
+      <input type="text" id="searchInput" placeholder="Search jobs..." />
+      <button onclick="searchJobs()">Search</button>
+      <div id="searchResults"></div>
+    </section>
+
+    <!-- 🏢 Department Filter -->
+    <section class="filter-section">
+      <h3>Filter by Department</h3>
+      <select id="deptSelect">
+        <option value="CSE">CSE</option>
+        <option value="ECE">ECE</option>
+        <option value="MECH">MECH</option>
+        <option value="AIDS">AIDS</option>
+        <option value="CIVIL">CIVIL</option>
+        <option value="IT">IT</option>
+      </select>
+      <button onclick="filterByDept()">Show Jobs</button>
+      <div id="deptResults"></div>
+    </section>
+
+  
+
+    <!-- 🤖 Chatbot -->
+    <section class="chatbot-section">
+      <h3>Ask NeuroBot</h3>
+      <input type="text" id="chatInput" placeholder="Ask me anything..." />
+      <button onclick="askBot()">Ask</button>
+      <div id="chatResponse"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 NeuroHire</p>
+  </footer>
+
+  <script>
+    function displayJobs(data, targetId) {
+      const container = document.getElementById(targetId);
+      container.innerHTML = '';
+
+      if (!data || data.length === 0) {
+        container.innerHTML = '<p>No jobs found.</p>';
+        return;
+      }
+
+      data.forEach(job => {
+        container.innerHTML += `
+          <div class="job-card">
+            <h4>${job.title}</h4>
+            <p><strong>Company:</strong> ${job.company}</p>
+            <p><strong>Location:</strong> ${job.location}</p>
+            <p><strong>Skills:</strong> ${job.skills.join(', ')}</p>
+            <p>${job.description}</p>
+            <a href="apply.html" class="apply-button">Apply Now</a>
+          </div>
+        `;
+      });
+    }
+
+    function searchJobs() {
+      const query = document.getElementById('searchInput').value.toLowerCase();
+      fetch(`http://localhost:5000/api/jobs/search?q=${query}`)
+        .then(res => res.json())
+        .then(data => displayJobs(data, 'searchResults'))
+        .catch(err => {
+          console.error('Search error:', err.message);
+          document.getElementById('searchResults').innerHTML = '<p>Something went wrong while searching.</p>';
+        });
+    }
+
+    function filterByDept() {
+      const dept = document.getElementById('deptSelect').value;
+      fetch(`http://localhost:5000/api/jobs/${dept}`)
+
+        .then(res => res.json())
+        .then(data => displayJobs(data, 'deptResults'))
+        .catch(err => {
+          console.error('Department filter error:', err.message);
+          document.getElementById('deptResults').innerHTML = '<p>Something went wrong while filtering by department.</p>';
+        });
+    }
+
+   function askBot() {
+      const question = document.getElementById('chatInput').value;
+      fetch('http://localhost:5000/api/chatbot/ask', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ question })
+      })
+        .then(res => res.json())
+        .then(data => {
+          document.getElementById('chatResponse').innerHTML = `<p><strong>Bot:</strong> ${data.answer}</p>`;
+        })
+        .catch(err => {
+          console.error('Chatbot error:', err.message);
+          document.getElementById('chatResponse').innerHTML = `<p><strong>Bot:</strong> Something went wrong.</p>`;
+        });
+    }
+    function isFakeJob(job) {
+  const suspiciousKeywords = ['pay to apply', 'urgent hiring', 'no interview'];
+  const salary = parseInt(job.salary);
+
+  return (
+    !job.company ||
+    !job.description ||
+    salary > 3000000 || // ₹30L+
+    suspiciousKeywords.some(keyword => job.description?.toLowerCase().includes(keyword))
+  );
+}
+
+  </script>
+</body>
+</html>
+

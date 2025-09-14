@@ -1,0 +1,698 @@
+[
+  {
+    "title": "AI Engineer",
+    "company": "NeuroTech",
+    "location": "Chennai",
+    "department": "CSE",
+    "skills": ["Python", "TensorFlow", "Machine Learning"],
+    "description": "Build and deploy AI models for intelligent job matching.",
+    "salary": "50000"
+    
+  },
+  {
+    "title": "Full Stack Developer",
+    "company": "CodeCraft",
+    "location": "Remote",
+    "department": "CSE",
+    "skills": ["React", "Node.js", "MongoDB", "Express"],
+    "description": "Develop scalable full-stack web applications.",
+    "salary": "30000"
+  },
+  {
+    "title": "Data Analyst",
+    "company": "InsightAI",
+    "location": "Hyderabad",
+    "department": "CSE",
+    "skills": ["SQL", "Python", "Tableau"],
+    "description": "Analyze datasets and generate actionable insights.",
+    "salary": "700000"
+  },
+  {
+    "title": "Software Engineer",
+    "company": "TechForge",
+    "location": "Bangalore",
+    "department": "CSE",
+    "skills": ["Java", "Spring Boot", "System Design"],
+    "description": "Design and build scalable backend systems.",
+    "salary": "100000"
+  },
+  {
+    "title": "Frontend Developer",
+    "company": "WebNest",
+    "location": "Coimbatore",
+    "department": "CSE",
+    "skills": ["HTML", "CSS", "JavaScript", "React"],
+    "description": "Create responsive web interfaces and enhance UX.",
+    "salary": "50000"
+  },
+  {
+    "title": "Mobile App Developer",
+    "company": "Appify",
+    "location": "Remote",
+    "department": "CSE",
+    "skills": ["Flutter", "Firebase", "Dart"],
+    "description": "Build cross-platform mobile applications.",
+    "salary": "400000"
+  },
+  {
+    "title": "Cloud DevOps Engineer",
+    "company": "SkyOps",
+    "location": "Chennai",
+    "department": "CSE",
+    "skills": ["AWS", "Docker", "CI/CD"],
+    "description": "Automate cloud deployments and manage infrastructure.",
+    "salary": "450000"
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "company": "SecureNet",
+    "location": "Remote",
+    "department": "CSE",
+    "skills": ["Network Security", "Ethical Hacking", "SIEM"],
+    "description": "Monitor and protect systems from cyber threats.",
+    "salary": "90000"
+  },
+  {
+    "title": "Backend Developer",
+    "company": "DevStream",
+    "location": "Hyderabad",
+    "department": "CSE",
+    "skills": ["Node.js", "Express", "MongoDB"],
+    "description": "Develop RESTful APIs and manage server-side logic.",
+    "salary": "80000"
+  },
+  {
+    "title": "NLP Engineer",
+    "company": "BotVerse",
+    "location": "Remote",
+    "department": "CSE",
+    "skills": ["NLP", "Transformers", "Hugging Face"],
+    "description": "Build conversational AI systems and language models.",
+    "salary": "70000"
+  },
+  {
+    "title": "Software Developer",
+    "company": "CodeBase",
+    "location": "Bangalore",
+    "department": "CSE",
+    "skills": ["C#", ".NET", "SQL Server"],
+    "description": "Develop enterprise software applications.",
+    "salary": "300000"
+
+  },
+  {
+    "title": "AI Research Intern",
+    "company": "NeuroLabs",
+    "location": "Chennai",
+    "department": "CSE",
+    "skills": ["Python", "Pandas", "Scikit-learn"],
+    "description": "Assist in AI research and model development.",
+    "salary": "200000"
+  },
+  {
+    "title": "Database Administrator",
+    "company": "DataCore",
+    "location": "Madurai",
+    "department": "CSE",
+    "skills": ["MySQL", "PostgreSQL", "Backup & Recovery"],
+    "description": "Manage and optimize database systems.",
+    "salary": "600000"
+  },
+  {
+    "title": "Game Developer",
+    "company": "PlayLogic",
+    "location": "Bangalore",
+    "department": "CSE",
+    "skills": ["Unity", "C#", "Game Physics"],
+    "description": "Develop interactive games for mobile and desktop.",
+    "salary": "100000"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "MLWorks",
+    "location": "Remote",
+    "department": "CSE",
+    "skills": ["Python", "Scikit-learn", "XGBoost"],
+    "description": "Build predictive models for real-world datasets.",
+    "salary": "300000"
+  },
+  {
+    "title": "Software QA Tester",
+    "company": "TestLogic",
+    "location": "Coimbatore",
+    "department": "CSE",
+    "skills": ["Selenium", "Jest", "Bug Tracking"],
+    "description": "Test software applications and ensure quality assurance.",
+    "salary": "5000000"
+  },
+  {
+    "title": "DevOps Intern",
+    "company": "CloudSprint",
+    "location": "Chennai",
+    "department": "CSE",
+    "skills": ["Linux", "Docker", "Git"],
+    "description": "Assist in CI/CD pipeline setup and cloud deployment tasks.",
+    "salary": "5000000"
+  },
+  {
+    "title": "UI/UX Designer",
+    "company": "DesignHive",
+    "location": "Remote",
+    "department": "CSE",
+    "skills": ["Figma", "Adobe XD", "User Research"],
+    "description": "Design intuitive interfaces and conduct usability testing.",
+    "salary": "200000"
+
+  },
+  {
+    "title": "Blockchain Developer",
+    "company": "ChainLabs",
+    "location": "Hyderabad",
+    "department": "CSE",
+    "skills": ["Solidity", "Ethereum", "Smart Contracts"],
+    "description": "Develop decentralized applications and blockchain protocols.",
+    "salary": "400000"
+  },
+  {
+    "title": "Technical Support Engineer",
+    "company": "HelpDeskPro",
+    "location": "Chennai",
+    "department": "CSE",
+    "skills": ["Troubleshooting", "Customer Service", "Networking"],
+    "description": "Provide technical assistance and resolve user issues.",
+    "salary": "3000000"
+  },
+
+  {
+    "title": "Embedded Systems Engineer",
+    "company": "ElectroCore",
+    "location": "Bangalore",
+    "department": "ECE",
+    "skills": ["C", "Microcontrollers", "IoT"],
+    "description": "Design and develop embedded solutions for smart devices.",
+    "salary": "200000"
+  },
+  {
+    "title": "VLSI Design Engineer",
+    "company": "ChipLogic",
+    "location": "Hyderabad",
+    "department": "ECE",
+    "skills": ["Verilog", "VHDL", "Digital Design"],
+    "description": "Work on chip-level design and simulation for next-gen processors.",
+    "salary": "200000"
+  },
+  {
+    "title": "Signal Processing Engineer",
+    "company": "WaveTech",
+    "location": "Chennai",
+    "department": "ECE",
+    "skills": ["MATLAB", "DSP", "Fourier Analysis"],
+    "description": "Develop algorithms for audio, image, and radar signal processing.",
+    "salary": "600000"
+  },
+  {
+    "title": "Control Systems Engineer",
+    "company": "AutoMotion",
+    "location": "Coimbatore",
+    "department": "ECE",
+    "skills": ["Simulink", "PID Control", "MATLAB"],
+    "description": "Design control systems for automotive and industrial applications.",
+    "salary": "300000"
+  },
+  {
+    "title": "IoT Developer",
+    "company": "SmartGrid",
+    "location": "Remote",
+    "department": "ECE",
+    "skills": ["Arduino", "MQTT", "Sensor Integration"],
+    "description": "Build IoT solutions for smart homes and industrial automation.",
+    "salary": "400000"
+  },
+  {
+    "title": "FPGA Developer",
+    "company": "LogicWave",
+    "location": "Bangalore",
+    "department": "ECE",
+    "skills": ["VHDL", "FPGA", "Xilinx"],
+    "description": "Develop and test FPGA-based digital systems.",
+    "salary": "90000"
+  },
+  {
+    "title": "Hardware Design Engineer",
+    "company": "BoardWorks",
+    "location": "Hyderabad",
+    "department": "ECE",
+    "skills": ["PCB Design", "Altium", "Schematic Capture"],
+    "description": "Design and validate hardware boards for embedded products.",
+    "salary": "500000"
+  },
+  {
+    "title": "Robotics Engineer",
+    "company": "RoboDynamics",
+    "location": "Chennai",
+    "department": "ECE",
+    "skills": ["ROS", "Embedded C", "Actuators"],
+    "description": "Develop robotic systems for automation and mobility.",
+    "salary": "50000"
+  },
+  {
+    "title": "RF Circuit Designer",
+    "company": "SignalCore",
+    "location": "Hyderabad",
+    "department": "ECE",
+    "skills": ["RF Design", "Spectrum Analysis", "MATLAB"],
+    "description": "Design RF circuits for wireless communication systems.",
+    "salary": "560000"
+  },
+  {
+    "title": "Telecom Network Engineer",
+    "company": "NetComm",
+    "location": "Coimbatore",
+    "department": "ECE",
+    "skills": ["LTE", "5G", "Network Planning"],
+    "description": "Plan and optimize telecom networks for high-speed connectivity.",
+    "salary": "540000"
+  },
+
+  {
+    "title": "Machine Learning Engineer",
+    "company": "NeuroTech",
+    "location": "Chennai",
+    "department": "AIDS",
+    "skills": ["Python", "Scikit-learn", "XGBoost"],
+    "description": "Build predictive models for real-world datasets.",
+    "salary": "900000"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "InsightAI",
+    "location": "Bangalore",
+    "department": "AIDS",
+    "skills": ["Python", "Statistics", "Data Cleaning"],
+    "description": "Analyze data and generate actionable insights.",
+    "salary": "500000"
+  },
+  {
+    "title": "AI Researcher",
+    "company": "DeepLogic",
+    "location": "Remote",
+    "department": "AIDS",
+    "skills": ["Pandas", "Model Evaluation", "Neural Networks"],
+    "description": "Conduct research on cutting-edge AI algorithms.",
+    "salary": "300000"
+  },
+  {
+    "title": "NLP Engineer",
+    "company": "BotVerse",
+    "location": "Hyderabad",
+    "department": "AIDS",
+    "skills": ["Transformers", "Hugging Face", "Text Classification"],
+    "description": "Build conversational AI systems and language models.",
+    "salary": "5000000"
+  },
+  {
+    "title": "MLOps Engineer",
+    "company": "ModelFlow",
+    "location": "Coimbatore",
+    "department": "AIDS",
+    "skills": ["Docker", "Kubernetes", "ML Pipelines"],
+    "description": "Deploy and monitor machine learning models in production.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Data Engineer",
+    "company": "DataForge",
+    "location": "Madurai",
+    "department": "AIDS",
+    "skills": ["Spark", "ETL", "SQL"],
+    "description": "Build scalable data pipelines and manage data infrastructure.",
+    "salary": "5000000"
+  },
+  {
+    "title": "AI Product Manager",
+    "company": "VisionAI",
+    "location": "Remote",
+    "department": "AIDS",
+    "skills": ["Product Strategy", "AI Roadmaps", "User Research"],
+    "description": "Lead development of AI-powered products and features.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Computer Vision Engineer",
+    "company": "PixelSense",
+    "location": "Bangalore",
+    "department": "AIDS",
+    "skills": ["OpenCV", "YOLO", "Image Segmentation"],
+    "description": "Develop vision-based AI solutions for real-time applications.",
+    "salary": "5000000"
+  },
+  {
+    "title": "AI Ethics Analyst",
+    "company": "FairAI",
+    "location": "Chennai",
+    "department": "AIDS",
+    "skills": ["Bias Detection", "Explainable AI", "Policy Analysis"],
+    "description": "Ensure ethical compliance and fairness in AI systems.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Chatbot Developer",
+    "company": "TalkBot",
+    "location": "Hyderabad",
+    "department": "AIDS",
+    "skills": ["Dialogflow", "JavaScript", "NLP"],
+    "description": "Build intelligent chatbots for customer support and automation.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Site Engineer",
+    "company": "InfraCore",
+    "location": "Chennai",
+    "department": "CIVIL",
+    "skills": ["AutoCAD", "Site Supervision", "Concrete Design"],
+    "description": "Manage on-site construction activities and ensure quality standards.",
+    "salary": "530000"
+  },
+  {
+    "title": "Structural Designer",
+    "company": "BuildLogic",
+    "location": "Bangalore",
+    "department": "CIVIL",
+    "skills": ["STAAD Pro", "Revit", "Structural Analysis"],
+    "description": "Design and analyze structural components for buildings and bridges.",
+    "salary": "580000"
+  },
+  {
+    "title": "Planning Engineer",
+    "company": "ProjectGrid",
+    "location": "Hyderabad",
+    "department": "CIVIL",
+    "skills": ["MS Project", "Primavera", "Scheduling"],
+    "description": "Plan and monitor construction timelines and resource allocation.",
+    "salary": "80000"
+  },
+  {
+    "title": "GIS Analyst",
+    "company": "GeoWorks",
+    "location": "Remote",
+    "department": "CIVIL",
+    "skills": ["ArcGIS", "QGIS", "Spatial Analysis"],
+    "description": "Analyze geographic data for infrastructure and urban planning.",
+    "salary": "5000000"
+  },
+  {
+    "title": "QA/QC Engineer",
+    "company": "QualityBuild",
+    "location": "Coimbatore",
+    "department": "CIVIL",
+    "skills": ["ISO Standards", "Inspection", "Quality Control"],
+
+    "description": "Ensure construction quality through inspections and compliance checks.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Transportation Planner",
+    "company": "TransitFlow",
+    "location": "Madurai",
+    "department": "CIVIL",
+    "skills": ["Traffic Modeling", "Urban Planning", "GIS"],
+    "description": "Design and optimize transportation systems for urban areas.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Water Resource Engineer",
+    "company": "HydroTech",
+    "location": "Chennai",
+    "department": "CIVIL",
+    "skills": ["Hydrology", "Stormwater Design", "EPANET"],
+    "description": "Design water distribution and drainage systems for sustainable development.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Construction Manager",
+    "company": "BuildMax",
+    "location": "Bangalore",
+    "department": "CIVIL",
+    "skills": ["Project Management", "Budgeting", "Site Coordination"],
+    "description": "Lead construction projects from planning to execution.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Environmental Engineer",
+    "company": "EcoInfra",
+    "location": "Hyderabad",
+    "department": "CIVIL",
+    "skills": ["Sustainability", "Waste Management", "Environmental Impact"],
+    "description": "Implement eco-friendly practices in infrastructure projects.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Quantity Surveyor",
+    "company": "CostLogic",
+    "location": "Coimbatore",
+    "department": "CIVIL",
+    "skills": ["Typing"],
+    "description": "Estimate project costs and manage construction budgets.",
+    "salary": "5000000"
+  },
+
+  {
+    "title": "Mechanical Design Engineer",
+    "company": "AutoMotion",
+    "location": "Chennai",
+    "department": "MECH",
+    "skills": ["SolidWorks", "AutoCAD", "GD&T"],
+    "description": "Design mechanical components and assemblies for automotive systems.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Thermal Systems Analyst",
+    "company": "HeatLogic",
+    "location": "Bangalore",
+    "department": "MECH",
+    "skills": ["ANSYS", "CFD", "Heat Transfer"],
+    "description": "Analyze and optimize thermal performance of mechanical systems.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Manufacturing Engineer",
+    "company": "BuildMax",
+    "location": "Coimbatore",
+    "department": "MECH",
+    "skills": ["Lean Manufacturing", "Six Sigma", "Process Optimization"],
+    "description": "Improve production efficiency and reduce waste in manufacturing lines.",
+    "salary": "5000000"
+  },
+  {
+    "title": "CAD Technician",
+    "company": "DesignForge",
+    "location": "Hyderabad",
+    "department": "NULL",
+    "skills": ["AutoCAD", "Drafting", "3D Modeling"],
+    "description": "Create detailed mechanical drawings and support design teams.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Robotics Engineer",
+    "company": "RoboDynamics",
+    "location": "Remote",
+    "department": "MECH",
+    "skills": ["ROS", "Actuators", "Embedded C"],
+    "description": "Develop robotic systems for industrial automation and mobility.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Tooling Engineer",
+    "company": "PrecisionTech",
+    "location": "Madurai",
+    "department": "MECH",
+    "skills": ["Tool Design", "CAM", "Machining"],
+    "description": "Design and maintain tools for high-precision manufacturing.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Automotive Engineer",
+    "company": "DriveLine",
+    "location": "Chennai",
+    "department": "MECH",
+    "skills": ["Vehicle Dynamics", "Powertrain", "NVH"],
+    "description": "Work on design and testing of automotive systems and components.",
+    "salary": "5000000"
+  },
+  {
+    "title": "CAM Programmer",
+    "company": "MachinaWorks",
+    "location": "",
+    "department": "MECH",
+    "skills": ["CAM Software", "CNC Programming", "G-Code"],
+    "description": "Program CNC machines for precision manufacturing tasks.",
+    "salary": "5000000"
+  },
+  {
+    "title": "HVAC Design Engineer",
+    "company": "CoolFlow",
+    "location": "Hyderabad",
+    "department": "MECH",
+    "skills": ["HVAC Design", "Duct Layout", "Load Calculation"],
+    "description": "Design heating, ventilation, and air conditioning systems for buildings.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Maintenance Engineer",
+    "company": "PlantOps",
+    "location": "Coimbatore",
+    "department": "MECH",
+    "skills": ["Preventive Maintenance", "Root Cause Analysis", "TPM"],
+    "description": "Ensure smooth operation of mechanical equipment and reduce downtime.",
+    "salary": "5000000"
+  },
+
+  {
+    "title": "Software Developer",
+    "company": "CodeNest",
+    "location": "Chennai",
+    "department": "IT",
+    "skills": ["Java", "Spring Boot", "SQL"],
+    "description": "Develop enterprise-grade applications for banking and finance.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Cloud Engineer",
+    "company": "SkyOps",
+    "location": "Bangalore",
+    "department": "IT",
+    "skills": ["AWS", "Terraform", "CI/CD"],
+    "description": "Manage cloud infrastructure and automate deployments.",
+    "salary": "5000000"
+  },
+  {
+    "title": "DevOps Engineer",
+    "company": "BuildStream",
+    "location": "Remote",
+    "department": "IT",
+    "skills": ["Docker", "Kubernetes", "Jenkins"],
+    "description": "Streamline development pipelines and ensure system reliability.",
+    "salary": "50000"
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "company": "SecureNet",
+    "location": "Hyderabad",
+    "department": "IT",
+    "skills": ["SIEM", "Firewalls", "Incident Response"],
+    "description": "Monitor and defend systems against cyber threats.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Network Administrator",
+    "company": "ConnectTech",
+    "location": "Coimbatore",
+    "department": "IT",
+    "skills": ["Typing"],
+    "description": "Maintain and troubleshoot enterprise network infrastructure.",
+    "salary": "5000000"
+  },
+  {
+    "title": "IT Support Specialist",
+    "company": "HelpDeskPro",
+    "location": "Madurai",
+    "department": "IT",
+    "skills": ["Troubleshooting", "Windows", "Customer Service"],
+    "description": "Provide technical support and resolve user issues.",
+    "salary": "5000000"
+  },
+  {
+    "title": "UI/UX Designer",
+    "company": "DesignHive",
+    "location": "Remote",
+    "department": "IT",
+    "skills": ["Figma", "Adobe XD", "User Research"],
+    "description": "Design intuitive interfaces and improve user experience.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Mobile App Developer",
+    "company": "Appify",
+    "location": "Bangalore",
+    "department": "IT",
+    "skills": ["Flutter", "Firebase", "Dart"],
+    "description": "Build cross-platform mobile applications.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Database Administrator",
+    "company": "DataCore",
+    "location": "Chennai",
+    "department": "IT",
+    "skills": ["MySQL", "PostgreSQL", "Backup & Recovery"],
+    "description": "Manage and optimize database systems for performance.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Digital Transformation Consultant",
+    "company": "TechRev",
+    "location": "Hyderabad",
+    "department": "IT",
+    "skills": ["Cloud Strategy", "Automation", "Business Analysis"],
+    "description": "Guide clients through digital modernization initiatives.",
+    "salary": "5000000"
+  },
+  {
+    "title": "Work From Home Opportunity",
+    "company": "",
+    "location": "Remote",
+    "department": "IT",
+    "skills": ["Typing", "Basic English"],
+    "description": "Urgent hiring! No interview required. Pay to apply.",
+    "salary": "4500000"
+  },
+  {
+    "title": "Quick Money Job",
+    "company": "FastCash Ltd",
+    "location": "Chennai",
+    "department": "General",
+    "skills": ["None"],
+    "description": "Earn ₹1L per day. No experience needed. Just pay ₹500 to register.",
+    "salary": "9999999"
+  },
+  {
+    "title": "Online Form Filling",
+    "company": "",
+    "location": "Coimbatore",
+    "department": "Data Entry",
+    "skills": ["Typing"],
+    "description": "Simple form filling job. No interview. Pay ₹300 to start.",
+    "salary": "4000000"
+  },
+  {
+    "title": "Mystery Shopper",
+    "company": "ShopSpy",
+    "location": "",
+    "department": "Retail",
+    "skills": ["Observation"],
+    "description": "Get paid to shop. No background check. Just send ₹100 to activate.",
+    "salary": "3500000"
+  },
+  {
+    "title": "Instant Job Offer",
+    "company": "JobMagic",
+    "location": "Hyderabad",
+    "department": "Marketing",
+    "skills": ["Communication"],
+    "description": "No interview. Immediate joining. Pay to apply.",
+    "salary": "5000000"
+  },
+  {
+  "title": "Quick Money Job",
+  "company": "",
+  "location": "Remote",
+  "department": "General",
+  "skills": ["None"],
+  "description": "Earn ₹1L per day. No experience needed. Pay to apply.",
+  "salary": "9999999"
+}
+
+]
+
+
+  

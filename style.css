@@ -1,0 +1,274 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f2f5f9;
+  color: #333;
+}
+
+header {
+  background-color: #1e2a38;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo h1 {
+  margin: 1;
+  font-size: 2.2em;
+}
+
+.tagline {
+  font-size: 1em;
+  color: #ccc;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #00bcd4;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+input, select, button {
+  padding: 10px;
+  margin: 5px 0;
+  font-size: 1em;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #00bcd4;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0097a7;
+}
+/* Apply page specific */
+.salary-filter,
+.fake-job-section {
+  background-color: #fff;
+  padding: 20px;
+  margin-top: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.results-section {
+  margin-top: 20px;
+}
+
+.job-card {
+  border-left: 5px solid #0078d4;
+  padding: 15px;
+  margin-bottom: 15px;
+  background-color: #f9f9f9;
+  border-radius: 6px;
+}
+
+
+/* Before */
+.job-card {
+  padding: 10px;
+}
+
+/* After */
+.job-card {
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #f0f4ff, #eaf6ff);
+  color: #333;
+  padding: 20px;
+}
+
+/* Container */
+.container {
+  max-width: 960px;
+  margin: auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.08);
+}
+
+/* Section Titles */
+h2 {
+  font-size: 24px;
+  color: #0078d4;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 10px;
+}
+
+/* Input Groups */
+.input-group {
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+input[type="number"],
+input[type="file"],
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  transition: border 0.3s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #0078d4;
+  outline: none;
+}
+
+/* Buttons */
+button {
+  background-color: #0078d4;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+/* Results Section */
+.results-section {
+  margin-top: 30px;
+}
+
+.job-card {
+  background-color: #fefefe;
+  border-left: 5px solid #0078d4;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.job-card h4 {
+  margin-bottom: 5px;
+  color: #0078d4;
+}
+
+.job-card p {
+  margin: 4px 0;
+  font-size: 15px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    padding: 20px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+.apply-button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.apply-button:hover {
+  background-color: #0056b3;
+}
+ss
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+#uploadStatus p {
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+#uploadStatus p[style*="green"] {
+  background-color: #e6f9e6;
+  border: 1px solid #2ecc71;
+}
+
+#uploadStatus p[style*="red"] {
+  background-color: #ffe6e6;
+  border: 1px solid #e74c3c;
+}
+
+
+footer {
+  background-color: #0078d4;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+}
+
+footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background-color:#1e2a38;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+input, select, button {
+  margin: 5px;
+  padding: 8px;
+}

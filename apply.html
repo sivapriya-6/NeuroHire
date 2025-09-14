@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Apply – NeuroHire</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Apply for Jobs</h2>
+
+  <!-- 📝 Application Form -->
+ <form id="applyForm" enctype="multipart/form-data">
+
+ <label>Name:</label>
+    <input type="text" name="name" required><br>
+   <input type="number" id="minSalary" placeholder="Min Salary (₹)" />
+<input type="number" id="maxSalary" placeholder="Max Salary (₹)" />
+<button onclick="filterBySalary()">Filter by Salary</button>
+<div id="salaryResults"></div>
+
+
+    <label>Department:</label>
+    <select name="department" id="deptSelect">
+      <option value="CSE">CSE</option>
+      <option value="ECE">ECE</option>
+      <option value="MECH">MECH</option>
+      <option value="AIDS">AIDS</option>
+      <option value="CIVIL">CIVIL</option>
+      <option value="IT">IT</option>
+    </select><br>
+
+      <label>Upload Resume (PDF):</label>
+  <input type="file" name="resume" id="resumeFile" accept=".pdf" required><br>
+  <button type="button" onclick="uploadResume()">Apply Now</button>
+</form>
+
+<div id="uploadStatus"></div>
+
+  <!-- 📂 Optional: Show Jobs by Department -->
+  <h3>Jobs in Selected Department</h3>
+  <button onclick="filterByDept()">Show Jobs</button>
+  <div id="deptResults"></div>
+  <section class="fake-job-section">
+  <h3>Detect Fake Jobs</h3>
+  <button onclick="detectFakeJobs()">Show Suspected Fake Jobs</button>
+  <div id="fakeResults"></div>
+</section>
+
+
+  <!-- 🔧 Script -->
+  <script>
+    function filterByDept() {
+      const dept = document.getElementById('deptSelect').value;
+      fetch(`http://localhost:5000/api/jobs/${dept}`)
+        .then(res => res.json())
+        .then(data => {
+          const container = document.getElementById('deptResults');
+          container.innerHTML = '';
+          if (data.length === 0) {
+            container.innerHTML = '<p>No jobs found for this department.</p>';
+            return;
+          }
+          data.forEach(job => {
+            container.innerHTML += `
+              <div class="job-card">
+                <h3>${job.title}</h3>
+                <p><strong>Company:</strong> ${job.company}</p>
+                <p><strong>Location:</strong> ${job.location}</p>
+                <p><strong>Skills:</strong> ${job.skills.join(', ')}</p>
+                <p>${job.description}</p>
+              </div>
+              <hr>
+            `;
+          });
+        })
+        .catch(err => {
+          console.error('Error fetching jobs:', err.message);
+          document.getElementById('deptResults').innerHTML = '<p>Something went wrong.</p>';
+        });
+    }
+  function filterBySalary() {
+  const min = document.getElementById('minSalary').value;
+  const max = document.getElementById('maxSalary').value;
+
+  fetch(`http://localhost:5000/api/jobs/salary/${min}/${max}`)
+    .then(res => res.json())
+    .then(data => {
+      console.log('Salary filter response:', data);
+      displayJobs(data, 'salaryResults');
+    })
+    .catch(err => {
+      console.error('Salary filter error:', err.message);
+      document.getElementById('salaryResults').innerHTML = '<p>Error filtering by salary.</p>';
+    });
+}
+
+
+function detectFakeJobs() {
+  fetch('http://localhost:5000/api/jobs/fake')
+    .then(res => res.json())
+    .then(data => displayJobs(data, 'fakeResults'))
+    .catch(err => {
+      console.error('Fake job detection error:', err.message);
+      document.getElementById('fakeResults').innerHTML = '<p>Something went wrong while detecting fake jobs.</p>';
+    });
+  }
+function uploadResume() {
+  const formData = new FormData();
+  const resume = document.getElementById('resumeFile').files[0];
+  const name = document.querySelector('input[name="name"]').value;
+  const department = document.getElementById('deptSelect').value;
+
+  if (!resume || !name || !department) {
+    document.getElementById('uploadStatus').innerHTML = `<p style="color: red;">❌ Please fill all fields and upload your resume.</p>`;
+    return;
+  }
+
+  formData.append('resume', resume);
+  formData.append('name', name);
+  formData.append('department', department);
+
+  fetch('http://localhost:5000/api/resume/upload', {
+    method: 'POST',
+    body: formData
+  })
+    .then(res => res.json())
+    .then(data => {
+      document.getElementById('uploadStatus').innerHTML = `<p style="color: green;">✅ Applied successfully! Thank you, ${name}.</p>`;
+      document.getElementById('applyForm').reset();
+      // ❌ No setTimeout here — message stays
+    })
+    .catch(err => {
+      document.getElementById('uploadStatus').innerHTML = `<p style="color: red;">❌ Upload failed. Try again.</p>`;
+      console.error('Resume upload error:', err.message);
+    });
+}
